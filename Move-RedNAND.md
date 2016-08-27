@@ -17,7 +17,7 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 3. Open Hourglass9 from arm9loaderhax by holding (Start) on boot
 4. Go to "EmuNAND Backup/Restore", then select the "EmuNAND Backup" option to backup your RedNAND to `NAND_emu.bin`
 5. Press (B) to get back to the main menu
-6. Go to "SysNAND Backup/Restore", then select the "SysNAND Restore" option to restore your SysNAND from `NAND_emu.bin`
+6. Go to "SysNAND Backup/Restore", then select the "SysNAND Restore (keep a9lh)" option to restore your SysNAND from `NAND_emu.bin`
 7. Press (Select) to eject your SD card
 8. Put your SD card in your computer, then copy `NAND_emu.bin` and `NAND_emu.bin.sha` from the `/files9/` folder on your SD card to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](NAND-Size) page; if it does not, you should delete it and make a new one!)**
 9. Delete `NAND_emu.bin` from the `/files9/` folder on your SD card after copying it

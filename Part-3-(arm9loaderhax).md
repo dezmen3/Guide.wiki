@@ -80,9 +80,9 @@ During this process, we also setup programs such as the following:
     + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh)
 2. Use the (A) button and the D-Pad to turn on the following:    
     + "Autoboot SysNAND"
+    + "Use SysNAND FIRM if booting with R (A9LH)"
     + "Show current NAND in System Settings"
     + "Show GBA boot screen in patched AGB_FIRM"
-    + "Use SysNAND FIRM if booting with R (A9LH)"
 3. If you are using a New 3DS, you should *also* enable the following:
     + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
 4. Press Start to save and reboot
@@ -95,7 +95,7 @@ During this process, we also setup programs such as the following:
 
 1. Open Hourglass9 from arm9loaderhax by holding Start on boot
 2. Go to "SysNAND Backup/Restore..."
-3. Select "SysNAND Restore"
+3. Select "SysNAND Restore (keep a9lh)"
 4. Confirm and restore from `NANDmin.bin`
 5. Go to the main menu, then press (Select) to eject your SD card, then put it in your computer
 6. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
