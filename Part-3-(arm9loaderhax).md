@@ -75,18 +75,18 @@ During this process, we also setup programs such as the following:
 ##### Section III - Configuring Luma3DS
 
 1. Hold select on boot to enter the Luma3DS menu
-  + Make sure to start holding the button before pressing power
-  + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)   
-  + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh)
+    + Make sure to start holding the button before pressing power
+    + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)   
+    + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh)
 2. Use the (A) button and the D-Pad to turn on the following:    
- + "Autoboot SysNAND"
- + "Show current NAND in System Settings"
- + "Show GBA boot screen in patched AGB_FIRM"
- + "Use SysNAND FIRM if booting with R (A9LH)"
+    + "Autoboot SysNAND"
+    + "Show current NAND in System Settings"
+    + "Show GBA boot screen in patched AGB_FIRM"
+    + "Use SysNAND FIRM if booting with R (A9LH)"
 3. If you are using a New 3DS, you should *also* enable the following:
- + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
+    + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
 4. Press Start to save and reboot
- + If it freezes, hold the power button until it shuts down, then continue with the instructions
+    + If it freezes, hold the power button until it shuts down, then continue with the instructions
 5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
 
 ##### Section IV - Restoring the System
@@ -102,13 +102,16 @@ During this process, we also setup programs such as the following:
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
+    + CHN Region: Delete `000000A1`
+    + KOR Region: Delete `000000A9`
+    + TWN Region: Delete `000000B1`
 7. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, copy the following firmware file to `/luma/`
-    + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
-    + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
+    + New 3DS: [`firmware.bin`](https://plailect.github.io/Guide/n3ds_firmware.torrent) ([mirror](https://mega.nz/#!N1cjRRqI!Et3l_IGe8rjCaBu6IXbfC4WhQkZqTNPMYW7f173mY8E)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3N4alpDTmFCV00))
+    + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/n3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
 8. Reinsert your SD card into your 3DS
 9. Your device should now be able to boot properly once more.
-  + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
-  + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
+    + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
+    + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
 
 ##### Section V - Injecting FBI
 
