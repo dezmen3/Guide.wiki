@@ -28,14 +28,7 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 14. Select the "Format SD (No EmuNAND)" option
 15. Press Select on the main menu to eject your SD card
 16. Put your SD card in your computer, then copy all your files back into it
-17. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
-    + EUR Region: Delete `00000098`
-    + JPN Region: Delete `00000082`
-    + USA Region: Delete `0000008f`
-    + CHN Region: Delete `000000A1`
-    + KOR Region: Delete `000000A9`
-    + TWN Region: Delete `000000B1`
 18. Reinsert your SD card into your 3DS and boot
-19. If you still get a black screen after downgrading and deleting the folder, [follow this troubleshooting guide](Troubleshooting#ts_sys_down)
+19. If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_down)
 
 Continue from [Part 3 - arm9loaderhax - Section V - Injecting FBI](Part-3-(arm9loaderhax)#section-v---removing-rednand-from-your-sd)
