@@ -29,43 +29,43 @@ After this process, only Old 3DSs will be able to access the eShop after creatin
 ##### Section I - Prep work
 
 1. Copy `GodMode9.bin` from the GodMode9 zip to the `/luma/payloads` folder on your SD card and rename `GodMode9.bin` in `/luma/payloads` to `up_GodMode9.bin`
-7. Copy `Decrypt9WIP.bin` to the `/luma/payloads/` folder on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
-1. Copy the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the ctrtransfer zip to the `/files9/` folder on your SD card
+2. Copy `Decrypt9WIP.bin` to the `/luma/payloads/` folder on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
+3. Copy the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the ctrtransfer zip to the `/files9/` folder on your SD card
 4. Reinsert your SD card into your 3DS
-4. Open Decrypt9 from arm9loaderhax by holding (X) during boot
-1. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
-2. Select the 9.2.0 ctrtransfer image when prompted by pressing (A)
-2. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
-3. Allow the transfer process to proceed automatically, this may take some time
-2. Once the transfer is complete, press Select to eject your SD card
-3. Put your SD card in your computer, then copy `NANDmin.bin` and `NANDmin.bin.sha` from the `/files9/` folder on your SD card to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](NAND-Size) page; if it does not, you should delete it and make a new one!)**
-4. Delete the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card after copying it
-5. Reinsert your SD card into your 3DS
+5. Open Decrypt9 from arm9loaderhax by holding (X) during boot
+6. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
+7. Select the 9.2.0 ctrtransfer image when prompted by pressing (A)
+8. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
+9. Allow the transfer process to proceed automatically, this may take some time
+10. Once the transfer is complete, press Select to eject your SD card
+11. Put your SD card in your computer, then copy `NANDmin.bin` and `NANDmin.bin.sha` from the `/files9/` folder on your SD card to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](NAND-Size) page; if it does not, you should delete it and make a new one!)**
+12. Delete the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card after copying it
+13. Reinsert your SD card into your 3DS
 
 ##### Section II - Editing SecureInfo
 
-6. Press (Start) then hold (Up) to reboot into arm9loaderhax GodMode9
+1. Press (Start) then hold (Up) to reboot into arm9loaderhax GodMode9
 **(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
-14. Navigate to `SYSNAND CTRNAND` -> `rw` -> `sys`
-15. Press (Y) on `SecureInfo_A` to copy it
-16. Press (Y) to paste a copy of `SecureInfo_A`
-17. Select "Copy path(s)"
-18. Press (A) to unlock SysNAND writing, then input the key combo given
-20. Select "Choose new name"
-20. Use the D-Pad to rename the file to `SecureInfo_C`, pressing (A) when you're done (overwrite any existing `SecureInfo_C`)
-18. Scroll down to the `SecureInfo_C` you just pasted
-21. Press (A) on `SecureInfo_C` then select "Show in Hexeditor"
-22. Press (A) to continue
-23. Press (A) to enter edit mode
-11. Go to the beginning of line 00000100 and press (A) on it
-12. Hold (A) while pressing (Up) or (Down) on the D-Pad to edit the number
-13. Change the first number pair on line 00000100 to the following pair that corresponds to *the region you want to change to*:
+2. Navigate to `SYSNAND CTRNAND` -> `rw` -> `sys`
+3. Press (Y) on `SecureInfo_A` to copy it
+4. Press (Y) to paste a copy of `SecureInfo_A`
+5. Select "Copy path(s)"
+6. Press (A) to unlock SysNAND writing, then input the key combo given
+7. Select "Choose new name"
+8. Use the D-Pad to rename the file to `SecureInfo_C`, pressing (A) when you're done (overwrite any existing `SecureInfo_C`)
+9. Scroll down to the `SecureInfo_C` you just pasted
+10. Press (A) on `SecureInfo_C` then select "Show in Hexeditor"
+11. Press (A) to continue
+12. Press (A) to enter edit mode
+13. Go to the beginning of line 00000100 and press (A) on it
+14. Hold (A) while pressing (Up) or (Down) on the D-Pad to edit the number
+15. Change the first number pair on line 00000100 to the following pair that corresponds to *the region you want to change to*:
     - "00" : JPN
     - "01" : USA
     - "02" : EUR
-13. Press (B) to exit edit mode, then save changes, then press (B) again to return to the directory
-19. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
-16. Press Start to reboot
+16. Press (B) to exit edit mode, then save changes, then press (B) again to return to the directory
+17. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
+18. Press Start to reboot
 
 ##### Section III - Region Settings
 

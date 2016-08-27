@@ -29,18 +29,18 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 ## <a name="ts_dsiware" />After doing the DSiWare Downgrade, my hacked save is gone
 
 1. If you don't have the game at all, link the NNID you bought the game with to **3DS #2** and download it on **3DS #2**
-1. On **3DS #1**, do [DSiWare Downgrade - Section III - Installing the save](DSiWare-Downgrade#section-iii---installing-the-save)
+2. On **3DS #1**, do [DSiWare Downgrade - Section III - Installing the save](DSiWare-Downgrade#section-iii---installing-the-save)
 3. On **3DS #1**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to your SD card
 4. Either put **3DS #1**'s SD card in **3DS #2**, or rename the `Nintendo 3DS` on **3DS #2**'s SD card and copy the `Nintendo 3DS` folder from **3DS #1**'s SD card to **3DS #2**'s SD card
-4. On **3DS #2**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to the system
-5. Return your SD cards to normal, then continue with the DSiWare Downgrade
+5. On **3DS #2**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to the system
+6. Return your SD cards to normal, then continue with the DSiWare Downgrade
 
 ## <a name="ts_otp_helper" />Decrypt9 or Hourglass9 won't restore / can't find my NAND backup
 
 1. Make sure you do not have any folder named "Decrypt9" on **the root** of your SD card
-1. Try redownloading and recopying the OTPHelper files
+2. Try redownloading and recopying the OTPHelper files
 3. Try checking your SD card file system with something like `fsck.vfat <sd partition path>` (on *nix) or `CHKDSK <sd drive letter> /F` (on Windows)
-2. Try backing up your SD card files, then formatting it and copying them back
+4. Try backing up your SD card files, then formatting it and copying them back
 5. Try a different SD card
 
 ## <a name="ts_sys_down" />Black screen on SysNAND boot
@@ -67,25 +67,25 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 2. Try resetting Luma's config and fix options
    1. Delete `/luma/config.bin` from your SD card
    2. Set your options when it boots
-2. Test booting Hourglass9
-   2. On Luma3DS, hold Start on boot
-3. Try deleting home menu's extdata
-   13. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
+3. Test booting Hourglass9
+   1. On Luma3DS, hold Start on boot
+4. Try deleting home menu's extdata
+   1. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
        + EUR Region: Delete `00000098`
        + JPN Region: Delete `00000082`
        + USA Region: Delete `0000008f`
 5. If you did **not** start Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you do not have a `firmware.bin` file in `/luma/`
-4. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
+6. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
-2. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
+7. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
    1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
    2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
    3. Insert your SD card into your 3DS and power on.
    4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
-4. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
-5. Try following [9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4.
-3. Ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
+8. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+9. Try following [9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4.
+10. Ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
 
 ## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
 

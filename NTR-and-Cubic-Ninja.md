@@ -30,16 +30,16 @@ If you have already hacked your 3DS before and have a RedNAND based CFW setup, t
 1. Install WAMP to the default directory
 2. Copy the contents of `3ds-private-update-server.zip` to `C:\wamp\www\` (overwrite existing files)
 3. Copy `update.php` to `C:\wamp\www\` (overwrite existing files)
-6. Copy the `updates` folder from the 9.2.0 firmware zip to `C:\wamp\www\`
-3. Move `node.exe` to `C:\wamp\www\updates`
-3. Move `C:\wamp\www\CdnCiaUnpack.js` to `C:\wamp\www\updates`
-4. In the `C:\wamp\www\updates` directory, drag `CdnCiaUnpack.js` onto `node.exe` to create `GetSystemUpdate.partial.xml`
-5. Move `node.exe`, `CdnCiaUnpack.js`, and `GetSystemUpdate.partial.xml` back to `C:\wamp\www\`
-6. Click the WAMP icon in your system tray, then click "Put Online"
-7. Use the command "ipconfig" in CMD to get your computer's IPv4 Address, you will need it soon
-8. Copy `ntr.bin` to the root of your SD card
-1. Create a folder named `files9` on the root of your SD card if it does not already exist
-2. Copy and merge the `3ds` folder from the Decrypt9WIP zip to root of your SD card
+4. Copy the `updates` folder from the 9.2.0 firmware zip to `C:\wamp\www\`
+5. Move `node.exe` to `C:\wamp\www\updates`
+6. Move `C:\wamp\www\CdnCiaUnpack.js` to `C:\wamp\www\updates`
+7. In the `C:\wamp\www\updates` directory, drag `CdnCiaUnpack.js` onto `node.exe` to create `GetSystemUpdate.partial.xml`
+8. Move `node.exe`, `CdnCiaUnpack.js`, and `GetSystemUpdate.partial.xml` back to `C:\wamp\www\`
+9. Click the WAMP icon in your system tray, then click "Put Online"
+10. Use the command "ipconfig" in CMD to get your computer's IPv4 Address, you will need it soon
+11. Copy `ntr.bin` to the root of your SD card
+12. Create a folder named `files9` on the root of your SD card if it does not already exist
+13. Copy and merge the `3ds` folder from the Decrypt9WIP zip to root of your SD card
 
 ##### Section II - Updating
 

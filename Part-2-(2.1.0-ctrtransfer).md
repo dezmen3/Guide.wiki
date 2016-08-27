@@ -33,15 +33,15 @@ You should be in Decrypt9 for these steps. If you are not in Decrypt9, follow [P
 
 1. Copy the 2.1.0 `.bin` and `.bin.sha` from the ctrtransfer zip to the `/files9/` folder on your SD card
 2. Reinsert your SD card into your 3DS
-1. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
-2. Select the 2.1.0 ctrtransfer image when prompted by pressing (A)
-2. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
+3. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
+4. Select the 2.1.0 ctrtransfer image when prompted by pressing (A)
+5. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
      + If you don't have enough space and this is skipped, just continue with the instructions; Part 3 accounts for this possibility
-3. Allow the transfer process to proceed automatically, this may take some time
-2. Once the transfer is complete, press (Select) to eject your SD card
-4. Delete the 2.1.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card
-5. Leave your SD card out of your 3DS
-6. Press (Start) to reboot with no SD card inserted
+6. Allow the transfer process to proceed automatically, this may take some time
+7. Once the transfer is complete, press (Select) to eject your SD card
+8. Delete the 2.1.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card
+9. Leave your SD card out of your 3DS
+10. Press (Start) to reboot with no SD card inserted
     + You can insert the SD card on 2.1 after the device has reached the home menu, but it will not complete the bootup process if you insert it before then
 
 *(Screen distortions or discolorations are normal for some devices while on 2.1.0, they will go away once you restore your backup)*

@@ -43,34 +43,34 @@ During this process, we also setup programs such as the following:
 ##### Section I - Prep work
 
 1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if your break your system**
-1. Create a folder named `cias` on the root of your SD card if it does not already exist
+2. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
-2. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card
-3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
-3. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-2. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
-3. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
-4. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card
-2. Copy `FBI.cia` from the FBI zip to the `/cias/` folder on your SD card
-1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
-2. Create a folder named `luma` on the root of your SD card
-3. Create a folder named `payloads` in the `luma` folder on your SD card
-7. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
-1. Copy `aeskeydb.bin` to the `/files9/` folder on your SD card
-2. Copy `DspDump.3dsx` to the `/3ds/` folder on your SD card
+4. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
+5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card
+6. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
+7. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
+8. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
+9. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
+10. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card
+11. Copy `FBI.cia` from the FBI zip to the `/cias/` folder on your SD card
+12. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
+13. Create a folder named `luma` on the root of your SD card
+14. Create a folder named `payloads` in the `luma` folder on your SD card
+15. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
+16. Copy `aeskeydb.bin` to the `/files9/` folder on your SD card
+17. Copy `DspDump.3dsx` to the `/3ds/` folder on your SD card
 
 ##### Section II - Installing arm9loaderhax
 
-12. Reinsert your SD card into your 2.1.0 3DS
-14. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
+1. Reinsert your SD card into your 2.1.0 3DS
+2. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
     + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
     + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
-14. Press (Select) to Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-18. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
-16. Shut down your console, hold the power button until it turns off if necessary
-18. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card your 2.1.0 3DS
+3. Press (Select) to Full Install
+4. The installer will now install arm9loaderhax on your device (this is very fast)
+5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
+6. Shut down your console, hold the power button until it turns off if necessary
+7. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card your 2.1.0 3DS
 
 ##### Section III - Configuring Luma3DS
 
@@ -78,35 +78,35 @@ During this process, we also setup programs such as the following:
   + Make sure to start holding the button before pressing power
   + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)   
   + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh)
-1. Use the (A) button and the D-Pad to turn on the following:    
+2. Use the (A) button and the D-Pad to turn on the following:    
  + "Autoboot SysNAND"
  + "Show current NAND in System Settings"
  + "Show GBA boot screen in patched AGB_FIRM"
  + "Use SysNAND FIRM if booting with R (A9LH)"
-2. If you are using a New 3DS, you should *also* enable the following:
+3. If you are using a New 3DS, you should *also* enable the following:
  + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
-2. Press Start to save and reboot
+4. Press Start to save and reboot
  + If it freezes, hold the power button until it shuts down, then continue with the instructions
-18. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
+5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
 
 ##### Section IV - Restoring the System
 
 **If, before following this guide, you already had an EmuNAND or RedNAND setup and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, now is the time to [follow Move RedNAND](Move-RedNAND).**
 
 1. Open Hourglass9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Backup/Restore..."
-2. Select "SysNAND Restore"
-3. Confirm and restore from `NANDmin.bin`
-6. Go to the main menu, then press (Select) to eject your SD card, then put it in your computer
-4. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
+2. Go to "SysNAND Backup/Restore..."
+3. Select "SysNAND Restore"
+4. Confirm and restore from `NANDmin.bin`
+5. Go to the main menu, then press (Select) to eject your SD card, then put it in your computer
+6. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
-4. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, copy the following firmware file to `/luma/`
+7. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, copy the following firmware file to `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
-6. Reinsert your SD card into your 3DS
-4. Your device should now be able to boot properly once more.
+8. Reinsert your SD card into your 3DS
+9. Your device should now be able to boot properly once more.
   + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
   + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
 
@@ -115,33 +115,33 @@ During this process, we also setup programs such as the following:
 **If you restored an EmuNAND or RedNAND that already contains FBI as part of the last section, you can skip this section.**
 
 1. Open Hourglass9 from arm9loaderhax by holding (Start) on boot
-11. Go to "SysNAND Backup/Restore", then select the "Health&Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press (Select) to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
-15. Copy `FBI_inject_with_banner.app` to the `/files9/` folder on your SD card and reinsert your SD card into your 3DS
-16. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press (A) and confirm to inject
-18. Go to the main menu, then press (Start) to reboot
+2. Go to "SysNAND Backup/Restore", then select the "Health&Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
+3. Press (Select) to eject your SD card, then put it in your computer
+4. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
+5. Double click `go.bat` *(or execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
+6. Copy `FBI_inject_with_banner.app` to the `/files9/` folder on your SD card and reinsert your SD card into your 3DS
+7. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
+8. Press down once to select `FBI_inject_with_banner.app`, then press (A) and confirm to inject
+9. Go to the main menu, then press (Start) to reboot
 
 ##### Section VI - Finalizing setup
 
-6. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
     + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
-8. Open Health and Safety (which is now FBI)
-9. Select "SD"
-9. Select "cias"
-9. Navigate to `FBI.cia` and press (A) to install
-9. Navigate to `hblauncher_loader.cia` and press (A) to install
-9. Navigate to `lumaupdater.cia` and press (A) to install
-10. Exit with the home button
-10. Launch the Homebrew Launcher from the home menu
-12. Select "DSP Dump"
-13. Press (Start) when prompted to exit
-14. Reboot while holding Start to launch Hourglass9
-15. Go to "SysNAND Backup/Restore", then select "Health&Safety Inject"
-16. Select `hs.app` (the original one that doesn't contain FBI), then press (A) and confirm to inject
-17. Press (Start) on the main menu to reboot!
+2. Open Health and Safety (which is now FBI)
+3. Select "SD"
+4. Select "cias"
+5. Navigate to `FBI.cia` and press (A) to install
+6. Navigate to `hblauncher_loader.cia` and press (A) to install
+7. Navigate to `lumaupdater.cia` and press (A) to install
+8. Exit with the home button
+9. Launch the Homebrew Launcher from the home menu
+10. Select "DSP Dump"
+11. Press (Start) when prompted to exit
+12. Reboot while holding Start to launch Hourglass9
+13. Go to "SysNAND Backup/Restore", then select "Health&Safety Inject"
+14. Select `hs.app` (the original one that doesn't contain FBI), then press (A) and confirm to inject
+15. Press (Start) on the main menu to reboot!
 
 You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing (A). *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
 

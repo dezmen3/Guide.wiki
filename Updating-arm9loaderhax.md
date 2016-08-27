@@ -23,16 +23,16 @@ These steps will also update your various payloads and the AES key database.
 
 1. Delete any existing `aeskeydb.bin` from the root of your SD card
 2. Copy `aeskeydb.bin` to the `/files9/` folder on your SD card
-7. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
-7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
-3. Copy `arm9loaderhax.bin` from the SafeA9LHInstaller zip to the `/luma/payloads` folder on your SD card
-4. Rename `arm9loaderhax.bin` in `/luma/payloads` to `down_safea9lhinstaller.bin`
-5. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
-6. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-7. Reinsert your SD card into your 3DS
-8. Boot the device while holding D-Pad down
-9. Press (Select) to update arm9loaderhax
-10. Power off the device and put your SD card back in your computer
-11. Delete the `a9lh` folder from the root of your SD card
-12. Delete `down_safea9lhinstaller.bin` from `/luma/payloads`
-13. Reinsert your SD card into your 3DS and boot
+3. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
+4. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
+5. Copy `arm9loaderhax.bin` from the SafeA9LHInstaller zip to the `/luma/payloads` folder on your SD card
+6. Rename `arm9loaderhax.bin` in `/luma/payloads` to `down_safea9lhinstaller.bin`
+7. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
+8. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
+9. Reinsert your SD card into your 3DS
+10. Boot the device while holding D-Pad down
+11. Press (Select) to update arm9loaderhax
+12. Power off the device and put your SD card back in your computer
+13. Delete the `a9lh` folder from the root of your SD card
+14. Delete `down_safea9lhinstaller.bin` from `/luma/payloads`
+15. Reinsert your SD card into your 3DS and boot
