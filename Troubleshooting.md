@@ -78,7 +78,7 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 6. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
-7. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
+7. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDanVaR3FTUTFqNFU)).
    1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
    2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
    3. Insert your SD card into your 3DS and power on.
