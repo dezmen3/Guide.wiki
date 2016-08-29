@@ -112,6 +112,8 @@ During this process, we also setup programs such as the following:
 9. Your device should now be able to boot properly once more.
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
     + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
+1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
 ##### Section V - Injecting FBI
 
@@ -129,8 +131,6 @@ During this process, we also setup programs such as the following:
 
 ##### Section VI - Finalizing setup
 
-1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
-    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 2. Open Health and Safety (which is now FBI)
 3. Select "SD"
 4. Select "cias"
