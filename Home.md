@@ -1,4 +1,4 @@
-#### This guide needs *your* help to seed [these](https://github.com/Plailect/Guide/archive/gh-pages.zip) *([rss](https://plailect.github.io/Guide/rss.xml))* torrents!
+#### Этому гайду нужна *ваша* помощь в раздаче [этих](https://github.com/Plailect/Guide/archive/gh-pages.zip) *([rss](https://plailect.github.io/Guide/rss.xml))* торрентов!
 
 #### To use the [torrent](https://en.wikipedia.org/wiki/Torrent_file) files in this guide, you will need a torrent client like [this](https://sourceforge.net/projects/trqtw/) one
 
